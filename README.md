@@ -1,6 +1,6 @@
 <h1 align="center">Bren Huber</h1>
 <p align="center">
-  AI and creative
+  Member of Technical Staff @ <a href="https://aside.com">Aside</a>
 </p>
 
 ---
