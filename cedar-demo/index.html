@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cedar Coffee · Shipping calculator</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><a href="./" aria-label="Cedar Coffee home">CEDAR<span>COFFEE</span></a><span class="badge">LOCAL DEMO</span></header>
+    <section class="intro"><p class="eyebrow">GOOD COFFEE, DELIVERED.</p><h1>A little closer to<br>your next cup.</h1><p>Calculate shipping before you stock up.<br>On us for orders of $48 or more. Otherwise, just $6.</p></section>
+    <section class="calculator" aria-labelledby="calculator-title">
+      <h2 id="calculator-title">Your shipping estimate</h2>
+      <label for="subtotal">Order subtotal (USD)</label>
+      <div class="input-wrap"><span aria-hidden="true">$</span><input id="subtotal" type="number" min="0" max="999999.99" step="0.01" value="36" inputmode="decimal" aria-describedby="hint error"></div>
+      <p id="hint" class="hint">Enter the cost of your coffee before shipping.</p>
+      <p id="error" class="error" role="alert" hidden></p>
+      <div id="estimate" aria-live="polite" aria-atomic="true">
+        <p id="message" class="message"></p>
+        <dl><div><dt>Subtotal</dt><dd id="subtotal-value"></dd></div><div><dt>Shipping</dt><dd id="shipping"></dd></div><div class="total"><dt>Estimated total</dt><dd id="total"></dd></div></dl>
+      </div>
+    </section>
+    <footer>Fresh coffee. Simple shipping.<span>Demo only · No checkout or payments</span></footer>
+  </main>
+</body>
+</html>
